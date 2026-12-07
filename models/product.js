@@ -5,6 +5,7 @@ const productSchema = new mongoose.Schema({
   category: String,
   image: String,
   description: String,
-  stock: { type: Number, default: 100 }
+  stock: { type: Number, default: 100 },
+  status: { type: String, default: 'Active' }
 }, { timestamps: true });
 module.exports = mongoose.model("Product", productSchema);
