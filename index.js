@@ -19,4 +19,5 @@ app.use('/api/orders', require('./routes/orderRoutes'));
 app.use('/api/categories', require('./routes/categoryRoutes'));
 app.use('/api/enquiries', require('./routes/enquiryRoutes'));
 
-app.listen(5000, () => console.log('Server on 5000'));
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log(`Server on ${PORT}`));
